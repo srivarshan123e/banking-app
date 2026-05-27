@@ -9,10 +9,10 @@ import { Component } from '@angular/core';
 })
 export class App {
 
-  balance: number = 1000;   // ✅ define variable
-  amount: number = 0;       // ✅ define variable
+  balance = 1000;
+  amount = 0;
 
-  transfer() {              // ✅ define method
+  transfer() {
     if (this.amount <= this.balance) {
       this.balance -= this.amount;
     }
